@@ -1,0 +1,55 @@
+/* Barra do topo, fixa ao rolar a página */
+.menu {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 32px;
+  background: linear-gradient(90deg, #1b5e3b, #2e8b57);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.titulo {
+  color: white;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* Espaço entre os botões do menu */
+.links {
+  display: flex;
+  gap: 12px;
+}
+
+/* Botões em formato de pílula */
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 22px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 999px;
+  transition: all 0.2s; /* animação suave */
+}
+
+/* Ao passar o mouse, o botão sobe um pouco */
+.menu a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Botão da página atual fica branco */
+.menu a.ativo {
+  background: white;
+  color: #1b5e3b;
+  border-color: white;
+}
+
+/* Área central, com largura limitada e centralizada */
+.conteudo {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 16px;
+}

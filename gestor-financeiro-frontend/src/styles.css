@@ -1,0 +1,15 @@
+* {
+  box-sizing: border-box;
+}
+
+/* Fonte e fundo da aplicação inteira */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef6f0;
+  color: #222;
+}
+
+h2 {
+  color: #1b5e3b;
+}

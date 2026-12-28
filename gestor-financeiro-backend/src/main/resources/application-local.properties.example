@@ -1,0 +1,1 @@
+spring.mongodb.uri=mongodb+srv://USUARIO:SENHA@SEU_CLUSTER.mongodb.net/gestor_financeiro?retryWrites=true&w=majority
